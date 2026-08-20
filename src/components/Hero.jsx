@@ -16,13 +16,13 @@ const slides = [
     description: "UNLEASH THE BEAST"
   },
   {
-    image: "/images/bg3.jpg",
+    image: "/images/bg3.webp",
     subtitle: "PERFORMANCE REDEFINED",
     title: "PORSCHE",
     description: "PURE DRIVING EXPERIENCE"
   },
   {
-    image: "/images/bg4.jpg",
+    image: "/images/bg4.webp",
     subtitle: "ENGINEERED TO WIN",
     title: "McLAREN",
     description: "AERODYNAMIC EXCELLENCE"
